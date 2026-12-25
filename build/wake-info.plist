@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key>
+  <string>com.kidus.billionaire.wake</string>
+  <key>CFBundleName</key>
+  <string>Hey KAI</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>KAI listens for "hey KAI" on your Mac. Your voice is turned into text on your Mac and never leaves it.</string>
+  <key>NSSpeechRecognitionUsageDescription</key>
+  <string>KAI listens for its name on-device. Nothing is sent to a server.</string>
+</dict>
+</plist>

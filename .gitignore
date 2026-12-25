@@ -1,0 +1,14 @@
+node_modules/
+dist/
+release/
+build/
+android/build/
+android/app/build/
+android/.gradle/
+*.log
+.DS_Store
+index-*.js
+
+# local Google OAuth client (secret) - never commit
+electron/google-client.json
+*.pptx

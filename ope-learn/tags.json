@@ -1,0 +1,24 @@
+[
+  {
+    "id": "t1",
+    "file": "src/components/CalendarView.jsx",
+    "start": 41,
+    "end": 42,
+    "first": "function ColorPicker({ color, preview, onChange }) {",
+    "skill": "file-types",
+    "stage": 0,
+    "kind": "read",
+    "ask": "What does the .jsx ending tell you about the kind of code in CalendarView.jsx?"
+  },
+  {
+    "id": "t2",
+    "file": "electron/google-search-domains.txt",
+    "start": 1,
+    "end": 1,
+    "first": "# Official Google Search domains to force through SafeSearch.",
+    "skill": "file-types",
+    "stage": 0,
+    "kind": "read",
+    "ask": "What does the .txt ending tell you about the kind of file google-search-domains.txt is?"
+  }
+]

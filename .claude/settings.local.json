@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(node_modules/.bin/electron /tmp/kd-smoke.cjs)",
+      "Bash(grep -v \"^$\")",
+      "Bash(node *)",
+      "Bash(stdbuf -oL grep -iE \"invalid_client|access_denied|auth refresh|auto refresh failed|not connected|calendar|connected!|redirect_uri|invalid_grant|token|ECONN|getaddrinfo|fetchEvents|Error: \")"
+    ]
+  }
+}
